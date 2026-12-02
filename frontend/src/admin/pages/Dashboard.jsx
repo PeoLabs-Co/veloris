@@ -21,10 +21,29 @@ function Dashboard() {
           </p>
 
           <div className="mt-8 grid grid-cols-4 gap-4">
-  <SummaryCard title="Sales" value="0" />
-  <SummaryCard title="Orders" value="0" />
-  <SummaryCard title="Customers" value="0" />
-  <SummaryCard title="Products" value="0" />
+  <SummaryCard
+  title="Revenue"
+  value="KES 0"
+  change="+0%"
+/>
+
+<SummaryCard
+  title="Orders"
+  value="0"
+  change="+0%"
+/>
+
+<SummaryCard
+  title="Customers"
+  value="0"
+  change="+0%"
+/>
+
+<SummaryCard
+  title="Products"
+  value="0"
+  change="+0%"
+/>
 </div>
 <div className="mt-8">
   <InventoryTable />

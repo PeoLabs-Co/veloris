@@ -1,3 +1,4 @@
+import { Link } from "react-router-dom";
 const getImageUrl = (image) => {
   if (!image) return "";
   if (image.startsWith("http://") || image.startsWith("https://")) {
@@ -11,7 +12,7 @@ export default function ProductCard({ product }) {
   const hasHoverImage = !!product.hoverImage;
 
   return (
-    <a href="#" className="group block overflow-hidden">
+    <Link to={`/products/${product.id}`} className="group block overflow-hidden">
       <div className="relative h-87.5 sm:h-112.5 overflow-hidden bg-surface-container-lowest rounded-none">
         {/* Primary Image */}
         <img
@@ -65,7 +66,7 @@ export default function ProductCard({ product }) {
           ${Number(product.price || 0).toFixed(2)}
         </p>
       </div>
-    </a>
+    </Link>
   );
 }
 
